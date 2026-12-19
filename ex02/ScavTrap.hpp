@@ -5,8 +5,8 @@
 /*                                                    +:+ +:+         +:+     */
 /*   By: bahkaya <bahkaya@student.42istanbul.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/12/19 17:03:26 by bahkaya           #+#    #+#             */
-/*   Updated: 2026/12/19 17:03:27 by bahkaya          ###   ########.fr       */
+/*   Created: 2026/12/19 17:02:52 by bahkaya           #+#    #+#             */
+/*   Updated: 2026/12/19 21:00:01 by bahkaya          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,7 +16,6 @@
 #include "ClapTrap.hpp"
 #include <string>
 
-// TODO: ClapTrap'in private uyelerine buradan erisebiliyor musun?
 class ScavTrap : public ClapTrap
 {
 public:
