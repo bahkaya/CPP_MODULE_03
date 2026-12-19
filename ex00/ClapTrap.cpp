@@ -90,7 +90,7 @@ void ClapTrap::beRepaired(unsigned int amount)
 {
 	if(_hitPoints == 0)
 	{
-		std::cout << _name << " can't be reparired" << std::endl;
+		std::cout << _name << " can't be repaired" << std::endl;
 		return;
 	}
 	else if(_energyPoints == 0)

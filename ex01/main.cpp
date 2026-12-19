@@ -10,4 +10,17 @@
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "ClapTrap.hpp"
+#include "ScavTrap.hpp"
+
+int main()
+{
+	ScavTrap scav("Serena");
+	scav.attack("enemy");
+	scav.takeDamage(30);
+	scav.beRepaired(10);
+	scav.guardGate();
+
+	ScavTrap scavCopy(scav);
+	ScavTrap other("Bob");
+	other = scav;
+}

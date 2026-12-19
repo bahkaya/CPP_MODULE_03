@@ -5,8 +5,8 @@
 /*                                                    +:+ +:+         +:+     */
 /*   By: bahkaya <bahkaya@student.42istanbul.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/12/19 17:02:36 by bahkaya           #+#    #+#             */
-/*   Updated: 2026/12/19 17:02:37 by bahkaya          ###   ########.fr       */
+/*   Created: 2026/12/19 17:02:24 by bahkaya           #+#    #+#             */
+/*   Updated: 2026/12/19 20:59:27 by bahkaya          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,7 +18,7 @@
 
 class ClapTrap
 {
-private:
+protected:
 	std::string _name;
 	unsigned int _hitPoints;
 	unsigned int _energyPoints;
